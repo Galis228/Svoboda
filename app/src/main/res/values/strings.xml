@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Свобода</string>
+    <string name="widget_small">Свобода — компактный</string>
+    <string name="widget_wide">Свобода — подробный</string>
+    <string name="widget_desc">Дни без привычки и сэкономленные деньги</string>
+    <string name="widget_tiny">Свобода — 1×1</string>
+    <string name="widget_slim">Свобода — 2×1</string>
+    <string name="widget_craving">Свобода — кнопка «Тянет»</string>
+    <string name="tile_craving">Тянет</string>
+    <string name="tile_win">+1 победа</string>
+</resources>
